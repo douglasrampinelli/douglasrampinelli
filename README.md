@@ -1,4 +1,5 @@
 # Olá, sou o Douglas Rampinelli! 👋
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/douglasrampinelli/)
 
 **Backend Developer | Java & Spring Boot | Software Architecture**
 
@@ -45,9 +46,3 @@ Tenho interesse especial em arquitetura de software, sistemas distribuídos, qua
 - Event-Driven Architecture
 - SOLID
 - Testes unitários e de integração
-
----
-
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/douglasrampinelli/)
